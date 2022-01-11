@@ -32,6 +32,17 @@ Social-Media-Web-App/
       -- dummyData.js "A file storing generated Users and Post to test front page functionality"
       -- index.js "Here initializes react and pushes App.js to the front page"
 -- server
+   -- models/
+      -- Post.js
+      -- User.js
+   -- node_modules/
+   -- public/images/
+   -- routes/
+      -- auth.js
+      -- post.js
+      -- users.js
+   -- .env
+   -- Procfile "initilization settings for Heroku"
 ```
 # Breakdown by File
 ## Home.jsx
